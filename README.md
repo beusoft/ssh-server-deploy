@@ -58,4 +58,12 @@ jobs:
           after_script: |
             whoami
 ```
+## 目标服务器 Ubuntu 20.04.6 LTS () 问题
 
+>OpenSSL version mismatch. Built against 3050003f, you have 30500010
+
+Ubuntu 20.04.6 LTS 请使用:
+
+```
+beusoft/ssh-server-deploy@alpine-3.14
+```
